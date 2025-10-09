@@ -56,11 +56,11 @@ export default function Travelbuc({ travelList, setTravelList }) {
         backgroundPosition: 'center',
       }}
     >
-      {/* Navbar */}
+      
       <AppBar position="static" sx={{ bgcolor: "#1565c0" }}>
         <Toolbar>
           <Typography variant="h6" sx={{ flexGrow: 1 }}>
-            🌍 Travel Bucket List
+             Travel Bucket List
           </Typography>
           <Button color="inherit" onClick={() => navigate('/')}>Home</Button>
           <Button color="inherit" onClick={() => navigate('/travelbuc')}>Bucket List</Button>
@@ -68,7 +68,7 @@ export default function Travelbuc({ travelList, setTravelList }) {
         </Toolbar>
       </AppBar>
 
-      {/* Input Section */}
+     
       <Box
         sx={{
           display: 'flex',
@@ -115,7 +115,7 @@ export default function Travelbuc({ travelList, setTravelList }) {
         </Stack>
       </Box>
 
-      {/* Cards Section */}
+      
       <Stack spacing={2} sx={{ alignItems: 'center', pb: 5 }}>
         {travelList.length === 0 ? (
           <Typography variant="h6" color="white">No places added yet.</Typography>
@@ -139,7 +139,7 @@ export default function Travelbuc({ travelList, setTravelList }) {
                   <Typography color="text.secondary">{item.date}</Typography>
                   <Typography variant="body2">{item.notes}</Typography>
 
-                  {/* Edit & Delete Buttons */}
+                
                   <Box sx={{ mt: 1, display: 'flex', justifyContent: 'space-between' }}>
                     <Button size="small" variant="outlined" onClick={() => handleEdit(index)}>Edit</Button>
                     <Button size="small" color="error" variant="outlined" onClick={() => handleDelete(index)}>Delete</Button>
@@ -152,3 +152,4 @@ export default function Travelbuc({ travelList, setTravelList }) {
     </Box>
   )
 }
+
